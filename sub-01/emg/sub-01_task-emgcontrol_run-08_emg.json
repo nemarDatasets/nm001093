@@ -1,0 +1,28 @@
+{
+  "TaskName": "emgcontrol",
+  "Manufacturer": "Delsys",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 34.34,
+  "RecordingType": "discontinuous",
+  "EMGReference": "Bipolar differential per sensor",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "13 wireless bipolar surface EMG sensors (Delsys Trigno Avanti) over shoulder and elbow muscles of the most-affected arm, plus 6-axis force/torque transducer (ATI Delta) auxiliary channels.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 13,
+  "MiscChannelCount": 6,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 30,
+      "LowpassCutoff": 450
+    }
+  },
+  "ManufacturersModelName": "Trigno Avanti",
+  "TaskDescription": "Isometric virtual-reality cursor reaching task block (ASSISTANCE EMG CONTROL, assistance level alpha=0.7).",
+  "InstitutionName": "IRCCS Fondazione Santa Lucia, Rome, Italy"
+}

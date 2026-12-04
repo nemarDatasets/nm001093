@@ -1,0 +1,33 @@
+{
+  "Name": "Raw EMG and isometric force data from a pilot study of assistive myoelectric control with adaptive visual feedback in virtual reality in chronic stroke survivors",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Matteo Nocilli",
+    "Andrea d'Avella",
+    "Denise Jennifer Berger"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "All participants gave written informed consent, and all procedures were conducted in conformance with the Declaration of Helsinki and were approved by the Ethical Review Board of Fondazione Santa Lucia, Rome, Italy (CE/PROG.899)."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/23733907",
+    "https://doi.org/10.3389/fbioe.2025.1628679"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/23733907",
+      "DOI": "10.5281/zenodo.23733907"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

@@ -1,0 +1,9 @@
+{
+  "tested_arm": {
+    "Description": "Most-affected upper limb tested during the experiment",
+    "Levels": {
+      "left": "Left arm",
+      "right": "Right arm"
+    }
+  }
+}
