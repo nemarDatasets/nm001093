@@ -1,0 +1,126 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Matteo Nocilli": {
+      "orcid": "0009-0000-3237-6254",
+      "affiliations": [
+        {
+          "name": "Fondazione Santa Lucia",
+          "identifier": "https://ror.org/05rcxtd95",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Rome Tor Vergata",
+          "identifier": "https://ror.org/02p77k626",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Andrea d'Avella": {
+      "orcid": "0000-0002-3393-4956",
+      "affiliations": [
+        {
+          "name": "University of Rome Tor Vergata",
+          "identifier": "https://ror.org/02p77k626",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Fondazione Santa Lucia",
+          "identifier": "https://ror.org/05rcxtd95",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Denise Jennifer Berger": {
+      "orcid": "0000-0002-4416-3659",
+      "affiliations": [
+        {
+          "name": "Fondazione Santa Lucia",
+          "identifier": "https://ror.org/05rcxtd95",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Rome Tor Vergata",
+          "identifier": "https://ror.org/02p77k626",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23733907",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fbioe.2025.1628679",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001093",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001093",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw EMG and isometric force data from a pilot study of assistive myoelectric control with adaptive visual feedback in virtual reality in chronic stroke survivors",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "145 MB (43 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains surface electromyography from 13 shoulder and elbow muscles and 6-axis isometric force/torque recordings from three chronic stroke survivors. Participants performed virtual-reality myoelectric control tasks with varying levels of assistance (alpha 0.0 to 1.0) and adaptive visual feedback. It is a BIDS conversion of a Zenodo release, supporting research on assistive myoelectric control for upper-limb motor recovery after stroke.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz from 13 shoulder and elbow muscles with a Delsys Trigno Avanti system, together with 6-axis isometric force/torque. Tasks were emgcontrol, forcecontrol and mvc, performed in virtual reality with varying assistance levels.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Virtual Reality",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+    },
+    {
+      "term": "Stroke Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+    },
+    {
+      "term": "myoelectric control"
+    },
+    {
+      "term": "isometric force"
+    },
+    {
+      "term": "adaptive visual feedback"
+    }
+  ],
+  "source_hash": "8635c47b681b6d1e1d083071b150ec15c69a453863e3c01124cffaf3ca63d88e"
+}
