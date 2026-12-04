@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001093-blue)](https://doi.org/10.82901/nemar.nm001093)
+
 # Raw EMG and isometric force data from a pilot study of assistive myoelectric control with adaptive visual feedback in virtual reality in chronic stroke survivors
 
 ## Overview
