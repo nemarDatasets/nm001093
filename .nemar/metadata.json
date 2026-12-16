@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EMG and isometric force data from a pilot study of assistive myoelectric control with adaptive visual feedback in virtual reality in chronic stroke survivors",
-  "description": "This dataset contains surface electromyography (13 shoulder and elbow muscles, 1000 Hz) and 6-axis isometric force/torque recordings from three chronic stroke survivors. Participants performed virtual-reality myoelectric control tasks with varying levels of assistance (alpha 0.0 to 1.0) and adaptive visual feedback. It supports research on assistive myoelectric control for upper-limb motor recovery after stroke.",
-  "methods_description": "Surface EMG was recorded from 13 shoulder and elbow muscles with a Delsys Trigno Avanti system at 1000 Hz, together with 6-axis isometric force/torque. Participants completed EMG control, force control, and maximal voluntary contraction (MVC) tasks in virtual reality with assistance levels from 0.0 to 1.0.",
+  "description": "This dataset contains surface electromyography (13 shoulder and elbow muscles) and 6-axis isometric force/torque recordings from three chronic stroke survivors. Participants performed virtual-reality myoelectric control tasks with varying levels of assistance (alpha 0.0 to 1.0) and adaptive visual feedback. It supports research on assistive myoelectric control for upper-limb motor recovery after stroke.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz from 13 shoulder and elbow muscles using a Delsys Trigno Avanti system, together with 6-axis isometric force/torque. Participants performed EMG control, force control, and maximum voluntary contraction (MVC) tasks in virtual reality at varying assistance levels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -58,14 +58,14 @@
       "term": "EMG"
     },
     {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
       "term": "Virtual Reality",
@@ -120,5 +120,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "80857bdca399ab2d61c45993e916e1ad3340bd2a1890705c5112210694e57ccc"
+  "source_hash": "0070936676fa9c1f440c39cfbca560c244121626355e33667a12a6960bd603d1"
 }
